@@ -51,4 +51,17 @@ Welcome to the Pingy wiki!
 }
 ```
 
+## Advanced
+You can also provide some launch flags to the application.
+
+| Flag | Description |
+|------|:-----------:|
+| `--config-path <path>` | The path of the configuration file, relative to the server root. |
+| `--cp <path>`          | ''                                                               |
+
+For example:
+```batch
+java -jar pingy-1.0.0-SNAPSHOT.jar --cp path/to/my/config.json
+```
+
 [Java 8]: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
