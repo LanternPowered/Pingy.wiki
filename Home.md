@@ -3,6 +3,10 @@ Welcome to the Pingy wiki!
 ## Prerequisites
 * [Java 8]
 
+## Downloads
+* [Releases]
+* [Snapshots]
+
 ## Installation
 <ol>
 <li>Download the latest (or recommend) Pingy build.</li>
@@ -67,3 +71,5 @@ java -jar pingy-1.0.0-SNAPSHOT.jar --cp path/to/my/config.json
 ```
 
 [Java 8]: http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+[Releases]: https://github.com/LanternPowered/Pingy/releases
+[Snapshots]: https://artifactory.lanternpowered.org/artifactory/webapp/#/artifacts/browse/tree/General/libs-snapshot-local/org/lanternpowered/pingy
