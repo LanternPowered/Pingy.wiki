@@ -62,8 +62,8 @@ Flag | Description
 -----|:-----------:
 `--config-path <path>`|The path of the configuration file, relative to the server root.
 `--cp <path>`         |''
-`--debug [true|false]`|Whether the debug mode should be enabled, displays more messages. Will fallback to `true` if no value is specified.
-`--d [true|false]`    |''
+`--debug [true\|false]`|Whether the debug mode should be enabled, displays more messages. Will fallback to `true` if no value is specified.
+`--d [true\|false]`    |''
 
 For example:
 ```batch
